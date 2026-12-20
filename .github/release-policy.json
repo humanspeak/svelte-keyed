@@ -1,6 +1,6 @@
 {
     "manager": "npm",
-    "event": "pull_request",
+    "event": "push",
     "manifests": ["package.json"],
     "lockfile": "package-lock.json",
     "readme": "unchanged"
